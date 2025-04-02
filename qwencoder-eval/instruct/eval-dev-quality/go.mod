@@ -2,6 +2,8 @@ module github.com/symflower/eval-dev-quality
 
 go 1.21.5
 
+toolchain go1.24.1
+
 require (
 	github.com/avast/retry-go v3.0.0+incompatible
 	github.com/jessevdk/go-flags v1.5.1-0.20210607101731-3927b71304df
@@ -30,7 +32,7 @@ require (
 	github.com/termie/go-shutil v0.0.0-20140729215957-bcacb06fecae // indirect
 	github.com/ulikunitz/xz v0.5.11 // indirect
 	github.com/yuin/goldmark v1.7.0 // indirect
-	golang.org/x/image v0.11.0 // indirect
+	golang.org/x/image v0.18.0 // indirect
 	golang.org/x/sys v0.18.0 // indirect
 	golang.org/x/term v0.18.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
