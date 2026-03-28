@@ -2,7 +2,7 @@ appdirs>=1.4.4
 beautifulsoup4==4.8.2
 blake3==0.4.1
 chardet==5.2.0
-cryptography==38.0.0
+cryptography==46.0.6
 datetime==5.5
 datasets==2.19.1
 Django==4.2.7
@@ -49,7 +49,7 @@ python-Levenshtein-wheels
 pytz==2023.3.post1
 PyYAML==6.0.1
 requests_mock==1.11.0
-requests==2.31.0
+requests==2.33.0
 Requests==2.31.0
 rsa==4.9
 scikit-image==0.18.0
